@@ -1,0 +1,31 @@
+[1.856s] Invoking command in '/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/build --no-deps symlink_data
+[2.057s] running develop
+[2.169s] running egg_info
+[2.169s] creating msee22_description.egg-info
+[2.179s] writing msee22_description.egg-info/PKG-INFO
+[2.179s] writing dependency_links to msee22_description.egg-info/dependency_links.txt
+[2.179s] writing requirements to msee22_description.egg-info/requires.txt
+[2.179s] writing top-level names to msee22_description.egg-info/top_level.txt
+[2.180s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[2.200s] reading manifest file 'msee22_description.egg-info/SOURCES.txt'
+[2.200s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[2.211s] running build_ext
+[2.212s] Creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.12/site-packages/msee22-description.egg-link (link to .)
+[2.212s] 
+[2.212s] Installed /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description
+[2.212s] running symlink_data
+[2.213s] creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/ament_index
+[2.213s] creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/ament_index/resource_index
+[2.213s] creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/ament_index/resource_index/packages
+[2.214s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/resource/msee22_description -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/ament_index/resource_index/packages
+[2.214s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/package.xml -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description
+[2.215s] creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/launch
+[2.215s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/launch/move_robot.launch.py -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/launch
+[2.215s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/launch/view_room.launch.py -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/launch
+[2.215s] creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/rviz
+[2.216s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/rviz/msee22.rviz -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/rviz
+[2.216s] creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/urdf
+[2.216s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/urdf/materials.xacro -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/urdf
+[2.217s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/urdf/inertials.xacro -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/urdf
+[2.217s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/urdf/msee22.urdf.xacro -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/urdf
+[2.263s] Invoked command in '/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/msee22_description/build --no-deps symlink_data

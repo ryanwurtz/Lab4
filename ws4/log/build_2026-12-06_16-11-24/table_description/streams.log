@@ -1,0 +1,15 @@
+[1.540s] Invoking command in '/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
+[1.739s] running develop
+[1.856s] running egg_info
+[1.865s] writing table_description.egg-info/PKG-INFO
+[1.865s] writing dependency_links to table_description.egg-info/dependency_links.txt
+[1.866s] writing requirements to table_description.egg-info/requires.txt
+[1.866s] writing top-level names to table_description.egg-info/top_level.txt
+[1.888s] reading manifest file 'table_description.egg-info/SOURCES.txt'
+[1.889s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[1.900s] running build_ext
+[1.901s] Creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.12/site-packages/table-description.egg-link (link to .)
+[1.901s] 
+[1.901s] Installed /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description
+[1.901s] running symlink_data
+[1.935s] Invoked command in '/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data

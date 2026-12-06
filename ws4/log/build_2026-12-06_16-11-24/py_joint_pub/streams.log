@@ -1,0 +1,18 @@
+[1.536s] Invoking command in '/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub/build --no-deps symlink_data
+[1.746s] running develop
+[1.859s] running egg_info
+[1.870s] writing py_joint_pub.egg-info/PKG-INFO
+[1.870s] writing dependency_links to py_joint_pub.egg-info/dependency_links.txt
+[1.870s] writing entry points to py_joint_pub.egg-info/entry_points.txt
+[1.870s] writing requirements to py_joint_pub.egg-info/requires.txt
+[1.870s] writing top-level names to py_joint_pub.egg-info/top_level.txt
+[1.891s] reading manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[1.891s] writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[1.903s] running build_ext
+[1.903s] Creating /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.12/site-packages/py-joint-pub.egg-link (link to .)
+[1.903s] Installing csv script to /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/py_joint_pub
+[1.904s] 
+[1.904s] Installed /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub
+[1.904s] running symlink_data
+[1.904s] symbolically linking /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub/resource/rwurtz.csv -> /home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub
+[1.943s] Invoked command in '/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryanw/classes/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ryanw/classes/ece569-fall2026/Lab4/ws4/build/py_joint_pub/build --no-deps symlink_data
